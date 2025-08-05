@@ -1,0 +1,14 @@
+/* Login Page Custom Styling */
+.login-body {
+    background-image: url('assets/login-bg.jpg'); /* Optional background */
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(5px);
+}
+
+.login-card {
+    max-width: 400px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+}
